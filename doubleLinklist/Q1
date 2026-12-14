@@ -1,0 +1,65 @@
+public class Q1 {
+    Node head;
+    Node tail;
+    class Node{
+        int data;
+        Node prev;
+        Node next;
+
+        public Node(int data) {
+            this.data = data;
+            this.prev = null;
+            this.next = null;
+        }
+    }
+
+    //addlast
+     public void addLast(int data){
+            Node newNode = new Node(data);
+            if(head == null){
+                head = tail =  newNode;
+            }else{
+                tail.next = newNode;
+                newNode.prev = tail;
+                tail = newNode; 
+            }
+        }
+
+        //printfrwd
+        public void printFrwd(){
+            if(head == null){
+                return;
+            }
+            Node curr = head;
+            while(curr != null){
+                System.out.print(curr.data + " ");
+                curr = curr.next;
+            }
+            System.out.println("null");
+        }
+
+        //printbrwd
+        public void printbrwd(){
+            if(tail == null){
+                return;
+            }
+            Node curr = tail;
+            while(curr != null){
+                System.out.print(curr.data + " ");
+                curr = curr.prev;
+            }
+            System.out.println("null");
+        }
+    public static void main(String[] args) {
+        Q1 list = new Q1();
+        list.addLast(10);
+        list.addLast(20);
+        list.addLast(30);
+        list.addLast(40);
+        list.addLast(50);
+
+        list.printFrwd();
+        list.printbrwd();
+    }
+    
+}
