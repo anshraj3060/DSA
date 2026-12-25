@@ -20,7 +20,7 @@ public class Q6 {
                 stack2.pop();
             }
         }
-        return stack1.equals(stack2);
+        return stack1.equals(stack2); //compare for stack
 
         /*StringBuilder sb1 = new StringBuilder("");
         StringBuilder sb2 = new StringBuilder("");
