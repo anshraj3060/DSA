@@ -39,4 +39,5 @@ public class Q6 {
         System.out.println(obj.backspaceCompare("a#c", "b"));
     }
 }
+//jgiy
 
